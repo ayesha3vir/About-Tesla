@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla - Electric Cars, Solar & Clean Energy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <svg viewBox="0 0 342 35" xmlns="http://www.w3.org/2000/svg" width="130" height="24">
+                <path d="M0 .1a9.7 9.7 0 0 0 7 7h11l.5.1v27.6h6.8V7.3L26 7h11a9.8 9.8 0 0 0 7-7H0zm238.6 0h-6.8v34.8H263a9.7 9.7 0 0 0 6-6.8h-10.2V0zm-52.3 6.8c3.6-1 6.6-3.8 7.4-6.9l-38.1.1v20.6H205c0 1.2.1 2.4.2 3.4H208v-4.5c-4.6.2-8.6 3.8-8.6 8.6 0 4.9 3.9 8.6 8.6 8.6h34.8v-13.5h-28.3c-9.1 0-16.5 7.4-16.5 16.5 0 9 7.4 16.5 16.5 16.5h28.3v-34.8H171c.2 1.4.2 2.8.2 4.4 0 11.3-9.1 20.3-20.3 20.3-11.3 0-20.3-9.1-20.3-20.3 0-11.3 9.1-20.3 20.3-20.3h.3l.1-18.7h30.2l.5 14.3zM34 0H17.5a9.6 9.6 0 0 0-7 3.1c-1.6 2-2.4 4.7-2.4 7.5V34h6.8V11.3h6.2v22.7h6.2V11.3h6.8V0H34zm52.3 24.8c-4.8-3.1-11.4-3.1-16.2-.3v20.4c5 2.8 11.4 2.8 16.2-.1V24.8zM82.5 0H66v34.8h6.5V0zm33.8 0H96v34.8h6.8V17.2l6.2-3.4 6.2 10.9V34.8H123V0h-6.7v13.5zm-22.3 20.3c-4.8 2.9-11.2 2.9-16-.3V6.1c4.8 2.8 11.2 2.9 16 .2V20.3z" fill="currentColor"/>
+            </svg>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#models">Model S</a></li>
+            <li><a href="#model3">Model 3</a></li>
+            <li><a href="#modelx">Model X</a></li>
+            <li><a href="#modely">Model Y</a></li>
+            <li><a href="#cybertruck">Cybertruck</a></li>
+            <li><a href="#solar">Solar</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#" class="shop-link">Shop</a>
+            <a href="#" class="account-link">Account</a>
+            <button class="menu-btn" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#models" onclick="toggleMenu()">Model S</a></li>
+            <li><a href="#model3" onclick="toggleMenu()">Model 3</a></li>
+            <li><a href="#modelx" onclick="toggleMenu()">Model X</a></li>
+            <li><a href="#modely" onclick="toggleMenu()">Model Y</a></li>
+            <li><a href="#cybertruck" onclick="toggleMenu()">Cybertruck</a></li>
+            <li><a href="#solar" onclick="toggleMenu()">Solar</a></li>
+            <li><a href="#energy" onclick="toggleMenu()">Energy</a></li>
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Electric Cars & Clean Energy</h1>
+            <p>Tesla is accelerating the world's transition to sustainable energy with electric cars, solar and integrated renewable energy solutions.</p>
+            <div class="hero-buttons">
+                <a href="#models" class="btn btn-primary">Explore Vehicles</a>
+                <a href="#solar" class="btn btn-secondary">Clean Energy</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Model S Section -->
+    <section class="car-section" id="models">
+        <div class="section-image" style="background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1617788138017-80ad40651399?w=1920') center/cover;"></div>
+        <div class="section-content">
+            <h2 class="car-name">Model S</h2>
+            <p class="car-tagline">Plaid</p>
+            <div class="car-specs">
+                <div class="spec">
+                    <span class="spec-value">1,020</span>
+                    <span class="spec-label">hp</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">1.99</span>
+                    <span class="spec-label">0-60 mph</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">396</span>
+                    <span class="spec-label">mi range</span>
+                </div>
+            </div>
+            <div class="car-price">
+                <span>Starting at $74,990</span>
+            </div>
+            <div class="car-actions">
+                <button class="btn btn-outline">Order Now</button>
+                <button class="btn btn-text">Test Drive</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model 3 Section -->
+    <section class="car-section" id="model3">
+        <div class="section-image" style="background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=1920') center/cover;"></div>
+        <div class="section-content">
+            <h2 class="car-name">Model 3</h2>
+            <p class="car-tagline">Performance</p>
+            <div class="car-specs">
+                <div class="spec">
+                    <span class="spec-value">450</span>
+                    <span class="spec-label">hp</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">3.1</span>
+                    <span class="spec-label">0-60 mph</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">315</span>
+                    <span class="spec-label">mi range</span>
+                </div>
+            </div>
+            <div class="car-price">
+                <span>Starting at $40,240</span>
+            </div>
+            <div class="car-actions">
+                <button class="btn btn-outline">Order Now</button>
+                <button class="btn btn-text">Test Drive</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model X Section -->
+    <section class="car-section" id="modelx">
+        <div class="section-image" style="background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1566055909643-a51b4271aa47?w=1920') center/cover;"></div>
+        <div class="section-content">
+            <h2 class="car-name">Model X</h2>
+            <p class="car-tagline">Plaid</p>
+            <div class="car-specs">
+                <div class="spec">
+                    <span class="spec-value">1,020</span>
+                    <span class="spec-label">hp</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">2.5</span>
+                    <span class="spec-label">0-60 mph</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">348</span>
+                    <span class="spec-label">mi range</span>
+                </div>
+            </div>
+            <div class="car-price">
+                <span>Starting at $79,990</span>
+            </div>
+            <div class="car-actions">
+                <button class="btn btn-outline">Order Now</button>
+                <button class="btn btn-text">Test Drive</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Y Section -->
+    <section class="car-section" id="modely">
+        <div class="section-image" style="background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%), url('https://images.unsplash.com/photo-1606611013016-969c19ba27bb?w=1920') center/cover;"></div>
+        <div class="section-content">
+            <h2 class="car-name">Model Y</h2>
+            <p class="car-tagline">Long Range</p>
+            <div class="car-specs">
+                <div class="spec">
+                    <span class="spec-value">384</span>
+                    <span class="spec-label">hp</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">4.8</span>
+                    <span class="spec-label">0-60 mph</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">330</span>
+                    <span class="spec-label">mi range</span>
+                </div>
+            </div>
+            <div class="car-price">
+                <span>Starting at $44,730</span>
+            </div>
+            <div class="car-actions">
+                <button class="btn btn-outline">Order Now</button>
+                <button class="btn btn-text">Test Drive</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cybertruck Section -->
+    <section class="car-section cybertruck-section" id="cybertruck">
+        <div class="section-image" style="background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.7) 100%), url('https://images.unsplash.com/photo-1679073029346-0e09c3f4c6e9?w=1920') center/cover;"></div>
+        <div class="section-content">
+            <h2 class="car-name">Cybertruck</h2>
+            <p class="car-tagline">Built for Any Planet</p>
+            <div class="car-specs">
+                <div class="spec">
+                    <span class="spec-value">500+</span>
+                    <span class="spec-label">mi range</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">2.6</span>
+                    <span class="spec-label">0-60 mph</span>
+                </div>
+                <div class="spec">
+                    <span class="spec-value">14,000</span>
+                    <span class="spec-label">lbs towing</span>
+                </div>
+            </div>
+            <div class="car-price">
+                <span>Starting at $79,990</span>
+            </div>
+            <div class="car-actions">
+                <button class="btn btn-outline">Order Now</button>
+                <button class="btn btn-text">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solar Section -->
+    <section class="solar-section" id="solar">
+        <div class="solar-header">
+            <h2>Solar Energy</h2>
+            <p>Power your home with 100% clean energy</p>
+        </div>
+        <div class="solar-grid">
+            <div class="solar-card">
+                <div class="solar-icon">
+                    <i class="fas fa-solar-panel"></i>
+                </div>
+                <h3>Solar Panels</h3>
+                <p>Produce clean energy from the sun and reduce or eliminate your electricity bills.</p>
+                <div class="solar-price">Starting at $2.01/W</div>
+                <button class="btn btn-outline">Learn More</button>
+            </div>
+            <div class="solar-card">
+                <div class="solar-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Powerwall</h3>
+                <p>Store your solar energy for use anytime, even when the grid goes down.</p>
+                <div class="solar-price">$11,500</div>
+                <button class="btn btn-outline">Order Now</button>
+            </div>
+            <div class="solar-card">
+                <div class="solar-icon">
+                    <i class="fas fa-house-chimney"></i>
+                </div>
+                <h3>Solar Roof</h3>
+                <p>Beautiful, integrated solar roofs that power your home seamlessly.</p>
+                <div class="solar-price">Custom Quote</div>
+                <button class="btn btn-outline">Get Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="features-header">
+            <h2>Why Tesla?</h2>
+            <p>The future of sustainable transportation</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-charging-station"></i>
+                </div>
+                <h3>Supercharger Network</h3>
+                <p>Access to over 50,000 Superchargers worldwide for convenient long-distance travel.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Safety First</h3>
+                <p>Tesla vehicles are designed to be the safest cars on the road with active safety features.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Over-the-Air Updates</h3>
+                <p>Your Tesla continuously improves with regular software updates adding new features.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <h3>Instant Performance</h3>
+                <p>Experience thrilling acceleration with instant torque and smooth power delivery.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Zero Emissions</h3>
+                <p>Drive with zero tailpipe emissions and reduce your carbon footprint significantly.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-wrench"></i>
+                </div>
+                <h3>Low Maintenance</h3>
+                <p>Fewer moving parts means less maintenance and more time on the road.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-item">
+                <div class="stat-number" data-target="50000">0</div>
+                <div class="stat-label">Superchargers Worldwide</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="6">0</div>
+                <div class="stat-label">Million+ Cars Delivered</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">Countries</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="99">0</div>
+                <div class="stat-label">% Uptime</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Energy Section -->
+    <section class="energy-section" id="energy">
+        <div class="energy-content">
+            <h2>Energy Storage & Generation</h2>
+            <p>Tesla's energy products work together to create a sustainable ecosystem for your home or business.</p>
+            <div class="energy-features">
+                <div class="energy-feature">
+                    <i class="fas fa-battery-full"></i>
+                    <h4>Powerwall</h4>
+                    <p>13.5 kWh of usable capacity to store solar or grid power</p>
+                </div>
+                <div class="energy-feature">
+                    <i class="fas fa-industry"></i>
+                    <h4>Megapack</h4>
+                    <p>Utility-scale energy storage for grid reliability</p>
+                </div>
+                <div class="energy-feature">
+                    <i class="fas fa-sun"></i>
+                    <h4>Solar Generation</h4>
+                    <p>Combined solar and storage solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="testimonials-header">
+            <h2>What Owners Say</h2>
+            <p>Join millions of happy Tesla owners worldwide</p>
+        </div>
+        <div class="testimonials-slider" id="testimonialSlider">
+            <div class="testimonial-card active">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Best car I've ever owned. The performance is incredible and I love never having to go to a gas station again."</p>
+                <div class="testimonial-author">- Sarah M., Model 3 Owner</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The Supercharger network makes road trips a breeze. Planning our next adventure already!"</p>
+                <div class="testimonial-author">- James K., Model Y Owner</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"My solar panels and Powerwall have completely transformed my energy independence. Best investment ever."</p>
+                <div class="testimonial-author">- Emily R., Solar Customer</div>
+            </div>
+        </div>
+        <div class="testimonial-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <h2>About Tesla</h2>
+            <p>Tesla was founded in 2003 by a group of engineers who wanted to prove that people didn't need to compromise to drive electric – that electric vehicles can be better, quicker and more fun to drive than gasoline cars.</p>
+            <div class="about-grid">
+                <div class="about-item">
+                    <h3>Mission</h3>
+                    <p>To accelerate the world's transition to sustainable energy.</p>
+                </div>
+                <div class="about-item">
+                    <h3>Vision</h3>
+                    <p>Creating the most compelling car company of the 21st century.</p>
+                </div>
+                <div class="about-item">
+                    <h3>Values</h3>
+                    <p>Excellence, innovation, sustainability and customer obsession.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to get the latest news, updates and exclusive offers from Tesla.</p>
+            <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Vehicles</h4>
+                    <ul>
+                        <li><a href="#models">Model S</a></li>
+                        <li><a href="#model3">Model 3</a></li>
+                        <li><a href="#modelx">Model X</a></li>
+                        <li><a href="#modely">Model Y</a></li>
+                        <li><a href="#cybertruck">Cybertruck</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Energy</h4>
+                    <ul>
+                        <li><a href="#solar">Solar Panels</a></li>
+                        <li><a href="#solar">Solar Roof</a></li>
+                        <li><a href="#energy">Powerwall</a></li>
+                        <li><a href="#energy">Megapack</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Charging</a></li>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tesla Clone. This is a demo website for educational purposes.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy & Legal</a>
+                    <a href="#">Sitemap</a>
+                    <a href="#">Careers</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
